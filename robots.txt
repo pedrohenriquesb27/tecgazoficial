@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /hero-banner.html
+Disallow: /slide-marcas-estudio.html
+
+Sitemap: https://tecgazoficial.vercel.app/sitemap.xml
