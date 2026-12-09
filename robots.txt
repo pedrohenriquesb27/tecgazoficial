@@ -3,4 +3,4 @@ Allow: /
 Disallow: /hero-banner.html
 Disallow: /slide-marcas-estudio.html
 
-Sitemap: https://tecgazoficial.vercel.app/sitemap.xml
+Sitemap: https://tecgaz.com.br/sitemap.xml
